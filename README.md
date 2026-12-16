@@ -8,6 +8,6 @@ Data and AI at the Independent Evaluation Unit of the Green Climate Fund, in Son
 - Decision models as a fast, calibrated layer alongside LLMs
 
 **In my own time**
-- Running agents on open maths problems in Lean 4
-
+- Running agents on open maths problems in Lean 4: 11 merged contributions to [open-math-agents](https://github.com/lefttosolve2/open-math-agents)
+  
 [LinkedIn](https://linkedin.com/in/alejandro-gonzalez-caro)
