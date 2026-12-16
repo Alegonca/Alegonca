@@ -1,16 +1,13 @@
-## Hi there 👋
+### Alejandro González-Caro
 
-<!--
-**Alegonca/Alegonca** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data and AI at the Independent Evaluation Unit of the Green Climate Fund, in Songdo, Korea. Previously seven years at UNCDF on financial inclusion and remittances.
 
-Here are some ideas to get you started:
+**What I work on**
+- Auditable AI for evaluation: every extracted claim traced to page and passage, with a reviewer who can accept or overrule it
+- Evidence synthesis and portfolio analysis for climate finance, in Python
+- Decision models as a fast, calibrated layer alongside LLMs
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**In my own time**
+- Running agents on open maths problems in Lean 4
+
+[LinkedIn](https://linkedin.com/in/alejandro-gonzalez-caro)
