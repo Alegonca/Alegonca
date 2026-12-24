@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="I build AI you can check. A highlighted word, linked through three checks to the passage it came from.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/header-dark.svg">
+  <img src="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/header-light.svg" width="100%" alt="I build AI you can check. A highlighted word, linked through three checks to the passage it came from.">
 </picture>
 
 I am a data scientist at the Independent Evaluation Unit of the Green Climate Fund. I turn thousands of documents and messy portfolio data into findings that people can trace and test.
