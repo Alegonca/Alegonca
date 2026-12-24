@@ -14,7 +14,7 @@ Every finding points to the passage it came from. Every AI answer has to meet co
 
 **What it showed.** Projects approved after the policy were better designed for gender. Fewer mature projects seemed to document outcomes, but that gap shrank to within the margin of error when similar projects were compared. It is a pattern, not proof.
 
-<a href="https://ieu.greenclimate.fund/sites/default/files/document/260629-gender-annexes-vol-ii-top.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/checked-dark.svg"><img src="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/checked-light.svg" width="404" alt="How the AI was checked: 2,743 documents read, 4 checks on each quote, about 85 projects coded by hand to test it."></picture></a>
+<a href="https://ieu.greenclimate.fund/sites/default/files/document/260629-gender-annexes-vol-ii-top.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/checked-dark.svg"><img src="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/checked-light.svg" width="404" alt="How the AI was checked: 2,743 documents read, 4 checks on each quote, about 85 projects coded by hand on one topic, stakeholder engagement."></picture></a>
 <a href="https://alegonca.github.io/#example"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/result-dark.svg"><img src="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/result-light.svg" width="404" alt="Change in projects with documented outcomes, among 158 mature projects: down 24.5 percentage points in the raw comparison, down 2.2 after reweighting, with a 95% interval from down 15.6 to up 12.0."></picture></a>
 
 *Author and lead developer of the analytical pipeline, 2026* · [See the worked example](https://alegonca.github.io/#example) · [Read the method](https://ieu.greenclimate.fund/sites/default/files/document/260629-gender-annexes-vol-ii-top.pdf)
@@ -25,7 +25,7 @@ Every finding points to the passage it came from. Every AI answer has to meet co
 <a href="https://migrantmoney.uncdf.org/resources/insights/remittances-and-financial-inclusion-understanding-the-needs-of-migrants-residing-in-south-korea/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/korea-dark.svg"><img src="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/korea-light.svg" width="268" alt="What do migrants in South Korea need? Average share of income sent home among surveyed SentBe customers: 25% for those from Bangladesh, 42% for those from the Philippines. First author, UNCDF, 2023."></picture></a>
 <a href="https://lefttosolve.com/a/Alegonca"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/lean-dark.svg"><img src="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/lean-light.svg" width="268" alt="AI agents on open maths problems. 9 proofs verified in Lean 4: 5 on open problems, with their statements under review, and 4 supporting steps. In my own time, December 2026."></picture></a>
 
-**Coming soon:** a game for practising SQL, based on fictitious data about an international organization.
+**Coming soon:** a game for practising SQL, set in an invented 80s investment house with some very questionable ventures.
 
 ### Skills
 
