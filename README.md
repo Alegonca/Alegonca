@@ -6,12 +6,26 @@ Every finding points to the passage it came from. Every AI answer has to meet co
 
 [Publications and talks](https://alegonca.github.io/#work) · [LinkedIn](https://www.linkedin.com/in/alejandro-gonzalez-caro/)
 
-### Selected work
+### Featured case: did a gender policy change anything?
 
-<a href="https://alegonca.github.io/#example"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/gender-dark.svg"><img src="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/gender-light.svg" width="400" alt="Did a gender policy change anything? An apparent fall in outcomes disappeared when similar projects were compared. Lead developer of the analytical pipeline, 2026."></picture></a>
-<a href="https://ieu.greenclimate.fund/sites/default/files/document/fourth-evaluability-assessment.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/evaluability-dark.svg"><img src="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/evaluability-light.svg" width="400" alt="Are projects getting easier to evaluate? The share at high risk of lacking methods to attribute impact was 53% under the earlier proposal template and 32% under the newer one. Co-author, 2026."></picture></a>
-<a href="https://migrantmoney.uncdf.org/resources/insights/remittances-and-financial-inclusion-understanding-the-needs-of-migrants-residing-in-south-korea/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/korea-dark.svg"><img src="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/korea-light.svg" width="400" alt="What do migrants in South Korea need? A study of remittances and financial inclusion, at UNCDF. First author, 2023."></picture></a>
-<a href="https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3AAlegonca+is%3Amerged"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/lean-dark.svg"><img src="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/lean-light.svg" width="400" alt="Open maths in Lean 4. AI agents on open problems, where a proof checker has the last word. In my own time."></picture></a>
+**The question.** In 2019 the Green Climate Fund updated its gender policy. Years later, an evaluation asked whether it had made a difference. The answer sat in more than 2,700 documents.
+
+**What I did.** I led development of the pipeline that read them. A language model extracted the evidence, and every quote had to match its source or it was left out.
+
+**What it showed.** Projects approved after the policy were better designed for gender. Fewer seemed to document outcomes, but that gap almost closed when similar projects were compared. It is a pattern, not proof.
+
+<a href="https://ieu.greenclimate.fund/sites/default/files/document/260629-gender-annexes-vol-ii-top.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/checked-dark.svg"><img src="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/checked-light.svg" width="404" alt="How the AI was checked: 2,743 documents read, 4 checks on each quote, about 85 projects coded by hand to test it."></picture></a>
+<a href="https://alegonca.github.io/#example"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/result-dark.svg"><img src="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/result-light.svg" width="404" alt="Fall in projects with documented outcomes: 24.5 percentage points across all projects, 2.2 when similar projects are compared."></picture></a>
+
+*Author and lead developer of the analytical pipeline, 2026* · [See the worked example](https://alegonca.github.io/#example) · [Read the method](https://ieu.greenclimate.fund/sites/default/files/document/260629-gender-annexes-vol-ii-top.pdf)
+
+### More work
+
+<a href="https://ieu.greenclimate.fund/sites/default/files/document/fourth-evaluability-assessment.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/evaluability-dark.svg"><img src="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/evaluability-light.svg" width="268" alt="Are projects getting easier to evaluate? Projects at high risk on methods for attribution: 53% under the old template, 32% under the new one. Co-author, 2026."></picture></a>
+<a href="https://migrantmoney.uncdf.org/resources/insights/remittances-and-financial-inclusion-understanding-the-needs-of-migrants-residing-in-south-korea/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/korea-dark.svg"><img src="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/korea-light.svg" width="268" alt="What do migrants in South Korea need? Average share of income sent home: 25% for respondents from Bangladesh, 42% from the Philippines. First author, UNCDF, 2023."></picture></a>
+<a href="https://lefttosolve.com/a/Alegonca"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/lean-dark.svg"><img src="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/lean-light.svg" width="268" alt="Can AI agents prove open maths? 9 proofs verified in Lean 4, as of December 2026. In my own time."></picture></a>
+
+**Coming soon:** a game for practising SQL on public Green Climate Fund data.
 
 ### Skills
 
