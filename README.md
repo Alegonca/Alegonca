@@ -36,7 +36,7 @@ Every finding points to the passage it came from. Every AI answer has to meet co
 
 **Tools:** Python (pandas, Plotly, Streamlit, LangChain), SQL (DuckDB), Power BI, Tableau, Excel, Git and GitHub, Lean 4
 
-**Models and APIs:** Anthropic (Claude), OpenAI, Kimi, and AI models run locally
+**Models and APIs:** Anthropic (Claude), OpenAI, Azure AI Foundry, Kimi, and AI models run locally
 
 **Recognition:** one of the Green Climate Fund's AI Champions
 
