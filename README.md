@@ -28,8 +28,8 @@ Every finding points to the passage it came from. Every AI answer has to meet co
 ### Skills
 
 <table>
-<tr><td><b>AI</b></td><td>RAG, structured extraction, embeddings, semantic search, AI agents, checking AI output against sources and human coding</td></tr>
-<tr><td><b>Models</b></td><td>Anthropic (Claude), OpenAI, Azure AI Foundry, Kimi, local models</td></tr>
+<tr><td><b>AI</b></td><td>RAG, embeddings, semantic search, rerankers, OCR, structured extraction, AI agents, checking AI output against sources and human coding</td></tr>
+<tr><td><b>Models</b></td><td>Anthropic (Claude), OpenAI, Azure AI Foundry, Microsoft-Decision-1, Kimi, local models</td></tr>
 <tr><td><b>Statistics</b></td><td>Causal inference, quasi-experimental design, inverse probability weighting, bootstrapping, hypothesis testing</td></tr>
 <tr><td><b>Data</b></td><td>Python (pandas, Plotly, Streamlit, LangChain), Jupyter, SQL, DuckDB, Power BI, Tableau, Excel, Git, pipelines, dashboards</td></tr>
 <tr><td><b>Evaluation</b></td><td>Evaluability assessment, evidence synthesis, portfolio analysis, surveys, focus groups</td></tr>
