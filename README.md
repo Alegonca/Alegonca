@@ -34,7 +34,9 @@ Every finding points to the passage it came from. Every AI answer has to meet co
 
 **Evaluation and research:** evaluability assessment, evidence synthesis, surveys, focus groups, writing and presenting findings
 
-**Tools:** Python (pandas, Plotly, Streamlit, LangChain), SQL (DuckDB), Power BI, Tableau, Excel, OpenAI API, Git and GitHub, Lean 4
+**Tools:** Python (pandas, Plotly, Streamlit, LangChain), SQL (DuckDB), Power BI, Tableau, Excel, Git and GitHub, Lean 4
+
+**Models and APIs:** Anthropic (Claude), OpenAI, Kimi, and AI models run locally
 
 **Recognition:** one of the Green Climate Fund's AI Champions
 
