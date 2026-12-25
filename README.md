@@ -1,6 +1,6 @@
 ### I build AI you can check.
 
-I turn thousands of documents and messy portfolio data into findings that people can trace and test, at the Independent Evaluation Unit of the Green Climate Fund.
+I am a **data scientist** working on evaluation and climate finance. I am Data and AI Associate at the Independent Evaluation Unit of the Green Climate Fund, and was previously at the UN Capital Development Fund. I turn thousands of documents and messy portfolio data into findings that people can trace and test, with Python, SQL, language models and causal inference.
 
 Every finding points to the passage it came from. Every AI answer has to meet conditions set in advance. A person can overrule any result.
 
@@ -24,17 +24,27 @@ Every finding points to the passage it came from. Every AI answer has to meet co
 <a href="https://ieu.greenclimate.fund/sites/default/files/document/fourth-evaluability-assessment.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/evaluability-wide-dark.svg"><img src="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/evaluability-wide-light.svg" width="404" alt="Are projects getting easier to evaluate? Projects at high risk on methods for attribution: 53% under the old template, 32% under the new one. Co-author, 2026."></picture></a>
 <a href="https://migrantmoney.uncdf.org/resources/insights/remittances-and-financial-inclusion-understanding-the-needs-of-migrants-residing-in-south-korea/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/korea-wide-dark.svg"><img src="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/korea-wide-light.svg" width="404" alt="What do migrants in South Korea need? Average share of income sent home among surveyed SentBe customers: 25% for those from Bangladesh, 42% for those from the Philippines. First author, UNCDF, 2023."></picture></a>
 
+### Skills
+
+**AI and language models:** retrieval-augmented generation (RAG), structured extraction, embeddings and semantic search, AI agents, checking AI output against sources and human coding
+
+**Statistics:** causal inference, quasi-experimental design, inverse probability weighting, bootstrapping, hypothesis testing, agreement and accuracy measures
+
+**Data:** pipelines, cleaning, modelling, portfolio analysis, dashboards and visualization
+
+**Evaluation and research:** evaluability assessment, evidence synthesis, surveys, focus groups, writing and presenting findings
+
+**Tools:** Python (pandas, Plotly, Streamlit, LangChain), SQL (DuckDB), Power BI, Tableau, Excel, OpenAI API, Git and GitHub, Lean 4
+
+**Recognition:** one of the Green Climate Fund's AI Champions
+
+**Languages:** Spanish, English, Korean, some French
+
 ### In my own time
 
 <a href="https://github.com/Alegonca/select-star-from-basement"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/game-card-dark.png"><img src="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/game-card-light.png" width="404" alt="SELECT * FROM BASEMENT, a game for practising SQL, set in an invented 80s investment house with some very questionable ventures. 58 cases and 232 training drills."></picture></a>
 <a href="https://lefttosolve.com/a/Alegonca"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/lean-card-dark.png"><img src="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/lean-card-light.png" width="404" alt="AI agents on open maths problems. 9 proofs verified in Lean 4: 5 on open problems, with their statements under review, and 4 supporting steps. In my own time, December 2026."></picture></a>
 
 Away from work, I solder broken remotes and toys back to life, still play Age of Empires II with friends, and drive in Euro Truck Simulator 2 with a wheel, pedals and a stick, respecting every speed limit. I don't own a car.
-
-### Skills
-
-**Tools:** Python, SQL, Lean 4<br>
-**Methods:** language models, embeddings, causal inference, statistics<br>
-**Languages:** Spanish, English, Korean, some French
 
 <sub>Views are my own and not those of the Green Climate Fund or its Independent Evaluation Unit.</sub>
