@@ -8,11 +8,9 @@ Every finding points to the passage it came from. Every AI answer has to meet co
 
 ### Featured case: did a gender policy change anything?
 
-**The question.** In 2019 the Green Climate Fund updated its gender policy. Years later, an evaluation asked whether it had made a difference. The answer sat in more than 2,700 documents.
+For an evaluation of the Green Climate Fund's approach to gender, I led development of the AI pipeline that read more than 2,700 documents. It kept only quotes that matched their source, exactly or closely.
 
-**What I did.** I led development of the pipeline that read them. A language model extracted the evidence, and every quote had to match its source, exactly or closely, or it was left out.
-
-**What it showed.** Projects approved after the policy were better designed for gender. Fewer mature projects seemed to document outcomes, but that gap shrank to within the margin of error when similar projects were compared. It is a pattern, not proof.
+Projects approved after the 2019 policy were better designed for gender. The apparent fall in documented outcomes shrank to within the margin of error once similar projects were compared. It is a pattern, not proof.
 
 <a href="https://alegonca.github.io/#example"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/policy-phone-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/policy-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/policy-wide-dark.svg"><img src="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/policy-wide-light.svg" width="818" alt="Compared fairly, the fall in outcomes almost disappears. Change after the gender policy in the share of projects, in percentage points, among 158 mature projects. Paperwork submitted: up 14.9 in the raw comparison, up 17.1 when similar projects are compared, 95% interval 7.7 to 28.0. Gender in project design: up 29.6 raw, up 29.0 compared, interval 17.0 to 42.8. Women reached in delivery: down 12.7 raw, up 11.5 compared, interval from down 6.6 to up 28.8, so it could be no change. Outcomes documented: down 24.5 raw, down 2.2 compared, interval from down 15.6 to up 12.0, so it could be no change."></picture></a>
 
