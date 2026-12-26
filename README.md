@@ -38,8 +38,10 @@ Every finding points to the passage it came from. Every AI answer has to meet co
 
 ### In my own time
 
-<a href="https://github.com/Alegonca/select-star-from-basement"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/game-dark.svg"><img src="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/game-light.svg" width="407" alt="SELECT * FROM BASEMENT, a game for practising SQL, set in an invented 80s investment house with some very questionable ventures. 58 cases and 232 training drills."></picture></a>
+<a href="https://alegonca.github.io/select-star-from-basement/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/game-dark.svg"><img src="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/game-light.svg" width="407" alt="SELECT * FROM BASEMENT, a game for practising SQL, set in an invented 80s investment house with some very questionable ventures. 58 cases and 232 training drills. Play now, in your browser."></picture></a>
 <a href="https://lefttosolve.com/a/Alegonca"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/lean-dark.svg"><img src="https://raw.githubusercontent.com/Alegonca/Alegonca/main/assets/lean-light.svg" width="407" alt="AI agents on open maths problems. 9 proofs verified in Lean 4: 5 on open problems, with their statements under review, and 4 supporting steps. In my own time, December 2026."></picture></a>
+
+*Both are open to anyone* · [Play the game](https://alegonca.github.io/select-star-from-basement/) · [Read its code](https://github.com/Alegonca/select-star-from-basement) · [See the proofs](https://lefttosolve.com/a/Alegonca)
 
 Away from work, I solder broken remotes and toys back to life, still play Age of Empires II with friends, and drive in Euro Truck Simulator 2 with a wheel, pedals and a stick, respecting every speed limit. I don't own a car.
 
